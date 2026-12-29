@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Free PDF Tools Online – Merge, Split, Compress PDF Free | Free PDF Store</title>
+<meta name="description" content="Free PDF Store par free PDF tools online — PDF merge, split, rotate, compress karein, images ko PDF banayein, PDF se images aur text nikalein — bilkul free, bina signup. Files aapke browser me hi process hoti hain, server par upload nahi hoti.">
+<meta name="keywords" content="free pdf tools online, merge pdf online free, split pdf, compress pdf online, jpg to pdf converter, pdf to jpg, rotate pdf, photo to pdf, pdf size kam kare, free pdf store">
+<meta name="author" content="Adi Gupta">
+<meta property="og:title" content="Free PDF Tools Online – Merge, Split, Compress PDF | Free PDF Store">
+<meta property="og:description" content="Merge, split, compress aur convert PDF — free, fast aur private. Files browser me hi process hoti hain.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6fb; --surface:#ffffff; --surface2:#eef1f8; --ink:#101828; --muted:#5b6b82;
+  --line:#dde4f0; --navy:#0b1633; --navy2:#132257; --red:#e5322d; --red-d:#c81e1a;
+  --teal:#0e9f8a; --amber:#f59e0b; --violet:#6d4bd8; --blue:#2563eb; --pink:#db2777;
+  --shadow:0 10px 30px rgba(16,24,40,.08); --shadow-lg:0 24px 50px rgba(11,22,51,.16);
+  --r:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a0f1e;--surface:#121a30;--surface2:#182238;--ink:#eef2fb;--muted:#9fb0c9;--line:#243252;--shadow:0 10px 30px rgba(0,0,0,.35);--shadow-lg:0 24px 50px rgba(0,0,0,.5)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{font-family:Sora,Manrope,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:1140px;margin:0 auto;padding:0 18px}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:14px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Sora,sans-serif;font-weight:800;font-size:1.12rem;letter-spacing:-.01em;padding:8px 0}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(140deg,var(--red),#ff6a3d);display:grid;place-items:center;box-shadow:0 8px 18px rgba(229,50,45,.35);flex:none}
+.logo span em{font-style:normal;color:var(--red)}
+.nav-links{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.92rem;color:var(--muted);padding:10px 12px;border-radius:10px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--ink);background:var(--surface2)}
+.owner-btn{margin-left:8px;border:1.5px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px;font-weight:800;font-size:.9rem;display:inline-flex;gap:7px;align-items:center;transition:transform .15s,border-color .2s,box-shadow .2s;min-height:40px}
+.owner-btn:hover{border-color:var(--red);box-shadow:var(--shadow)}
+.owner-btn:active{transform:scale(.96)}
+@media(max-width:760px){.nav-links a:not(.keep){display:none}}
+@media(max-width:560px){.nav-links a.keep{display:none}.logo{font-size:1rem;white-space:nowrap}.owner-btn{white-space:nowrap;padding:8px 13px;font-size:.85rem}}
+@media(max-width:400px){.logo{font-size:.92rem;gap:8px}.logo-mark{width:34px;height:34px}.owner-btn{padding:8px 10px;font-size:.8rem}}
+
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(900px 480px at 85% -10%,#27408f 0%,transparent 60%),radial-gradient(700px 420px at -10% 110%,#5b1f4d 0%,transparent 55%),linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding-top:56px;padding-bottom:64px;align-items:center}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:6px 13px;border-radius:999px;font-size:.82rem;font-weight:800;letter-spacing:.02em}
+.hero .kicker i{width:8px;height:8px;border-radius:50%;background:#2ee6a8;display:block;box-shadow:0 0 0 4px rgba(46,230,168,.25)}
+.hero h1{font-size:clamp(2.1rem,5.2vw,3.4rem);font-weight:800;letter-spacing:-.02em;margin:18px 0 14px}
+.hero h1 .hl{color:#ff7a59}
+.hero p.lead{color:#c4d2f2;font-size:1.08rem;max-width:34rem;margin:0 0 26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:14px;padding:14px 24px;font-weight:800;font-size:1rem;text-decoration:none;transition:transform .15s,box-shadow .2s,background .2s;min-height:50px;position:relative;overflow:hidden}
+.btn:active{transform:scale(.965)}
+.btn-red{background:linear-gradient(140deg,var(--red),#ff5a3c);color:#fff;box-shadow:0 14px 28px rgba(229,50,45,.4)}
+.btn-red:hover{box-shadow:0 18px 34px rgba(229,50,45,.5);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.trust{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.trust span{display:inline-flex;gap:7px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 13px;font-size:.85rem;font-weight:700;color:#dbe6ff}
+.trust svg{flex:none}
+/* hero visual */
+.hero-visual{position:relative;min-height:340px}
+.doc{position:absolute;background:#fff;color:#101828;border-radius:16px;box-shadow:var(--shadow-lg);padding:20px;width:230px}
+.doc .doc-tag{display:inline-block;background:#ffe9e7;color:var(--red-d);font-weight:800;font-size:.72rem;letter-spacing:.06em;padding:4px 9px;border-radius:7px}
+.doc .bar{height:9px;border-radius:99px;background:#e6ebf5;margin-top:12px}
+.doc .bar.w70{width:70%}.doc .bar.w45{width:45%}.doc .bar.red{background:#ffc9c4;width:55%}
+.doc-a{left:4%;top:8%;transform:rotate(-6deg);animation:float 6s ease-in-out infinite}
+.doc-b{right:2%;top:34%;transform:rotate(5deg);animation:float 7s ease-in-out infinite reverse}
+.doc-b .doc-tag{background:#e2f6f1;color:#077a68}
+.pill{position:absolute;display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.96);color:#101828;font-weight:800;font-size:.86rem;padding:10px 15px;border-radius:999px;box-shadow:var(--shadow-lg);animation:float 5.5s ease-in-out infinite}
+.pill i{width:10px;height:10px;border-radius:50%;display:block}
+.pill-1{left:0;bottom:16%}
+.pill-2{right:6%;top:2%;animation-delay:-2s}
+.pill-3{right:16%;bottom:0;animation-delay:-3.5s}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -11px}}
+@media(max-width:880px){.hero-in{grid-template-columns:1fr;padding-top:42px;padding-bottom:48px}.hero-visual{min-height:300px;max-width:440px}}
+
+/* ---------- Ad slots ---------- */
+.ad-slot{margin:26px auto;max-width:1140px;padding:0 18px}
+.ad-box{border:2px dashed var(--line);border-radius:16px;background:var(--surface2);color:var(--muted);text-align:center;padding:20px 16px;font-size:.86rem}
+.ad-box b{display:block;letter-spacing:.14em;font-size:.7rem;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.ad-box .ad-size{font-weight:800;color:var(--ink);font-size:.95rem}
+.ad-rect .ad-box{padding:34px 16px}
+
+/* ---------- Sections ---------- */
+section.block{padding-top:44px;padding-bottom:8px}
+.sec-head{max-width:44rem;margin-bottom:24px}
+.sec-head h2{font-size:clamp(1.55rem,3.6vw,2.15rem);font-weight:800;letter-spacing:-.015em}
+.sec-head p{color:var(--muted);margin:10px 0 0;font-size:1.02rem}
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding:4px 16px;max-width:520px;margin-bottom:22px;transition:border-color .2s,box-shadow .2s}
+.searchbar:focus-within{border-color:var(--red);box-shadow:0 0 0 4px rgba(229,50,45,.13)}
+.searchbar input{border:0;outline:0;background:none;flex:1;min-height:46px;font-weight:600;min-width:0}
+.searchbar input::placeholder{color:var(--muted)}
+
+/* tool cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:22px;text-align:left;width:100%;display:block;transition:transform .22s cubic-bezier(.2,.8,.3,1.2),box-shadow .22s,border-color .22s;position:relative}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:transparent}
+.card:active{transform:scale(.975)}
+.card.active{border-color:var(--red);box-shadow:0 0 0 3px rgba(229,50,45,.16),var(--shadow)}
+.card .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;margin-bottom:15px;color:#fff;transition:transform .25s}
+.card:hover .ic{transform:scale(1.09) rotate(-4deg)}
+.card h3{font-size:1.12rem;font-weight:700;margin-bottom:6px}
+.card p{color:var(--muted);margin:0;font-size:.93rem}
+.card .go{margin-top:14px;font-weight:800;font-size:.88rem;color:var(--red);display:inline-flex;gap:6px;align-items:center}
+.card .go svg{transition:transform .2s}
+.card:hover .go svg{transform:translateX(4px)}
+.ic-red{background:linear-gradient(140deg,#e5322d,#ff6a3d)} .ic-blue{background:linear-gradient(140deg,#2563eb,#38bdf8)}
+.ic-teal{background:linear-gradient(140deg,#0e9f8a,#2dd4bf)} .ic-violet{background:linear-gradient(140deg,#6d4bd8,#a78bfa)}
+.ic-amber{background:linear-gradient(140deg,#f59e0b,#fbbf24)} .ic-pink{background:linear-gradient(140deg,#db2777,#f472b6)}
+.ic-green{background:linear-gradient(140deg,#16a34a,#4ade80)} .ic-navy{background:linear-gradient(140deg,#132257,#3b5bdb)}
+.ic-cyan{background:linear-gradient(140deg,#0891b2,#22d3ee)}
+
+/* ---------- Workspace ---------- */
+.workspace{background:var(--surface);border:1.5px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:26px;margin-top:8px}
+.ws-head{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;margin-bottom:20px}
+.ws-head h3{font-size:1.4rem;font-weight:800}
+.ws-head p{color:var(--muted);margin:5px 0 0;max-width:38rem}
+.ws-badge{margin-left:auto;background:#e2f6f1;color:#077a68;font-weight:800;font-size:.8rem;padding:7px 12px;border-radius:999px;display:inline-flex;gap:6px;align-items:center}
+@media(prefers-color-scheme:dark){.ws-badge{background:#0d2f2a;color:#2ee6a8}}
+.panel{display:none}
+.panel.on{display:block;animation:panelIn .35s cubic-bezier(.2,.8,.3,1)}
+@keyframes panelIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.drop{border:2.5px dashed var(--line);border-radius:18px;background:var(--surface2);text-align:center;padding:34px 18px;transition:border-color .2s,background .2s,transform .2s;cursor:pointer}
+.drop:hover,.drop.over{border-color:var(--red);background:color-mix(in srgb,var(--red) 5%,var(--surface2))}
+.drop.over{transform:scale(1.012)}
+.drop .big{font-family:Sora,sans-serif;font-weight:700;font-size:1.12rem;margin:12px 0 4px}
+.drop p{color:var(--muted);margin:0;font-size:.92rem}
+.drop .pick{margin-top:16px}
+.filelist{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.filelist li{display:flex;align-items:center;gap:12px;background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 14px;animation:panelIn .3s}
+.filelist .fname{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0;font-size:.94rem}
+.filelist .fsize{color:var(--muted);font-size:.85rem;font-weight:700;flex:none}
+.fbtn{border:1px solid var(--line);background:var(--surface);border-radius:9px;min-width:38px;min-height:38px;font-weight:800;display:grid;place-items:center;transition:transform .13s,border-color .2s;flex:none}
+.fbtn:hover{border-color:var(--red)}
+.fbtn:active{transform:scale(.9)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:18px}
+.field label{display:block;font-weight:800;font-size:.87rem;margin-bottom:7px}
+.field select,.field input[type=text],.field input[type=number]{width:100%;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;min-height:48px;font-weight:600;outline:none;transition:border-color .2s,box-shadow .2s}
+.field select:focus,.field input:focus{border-color:var(--red);box-shadow:0 0 0 4px rgba(229,50,45,.13)}
+.field .hint{color:var(--muted);font-size:.83rem;margin-top:6px}
+input[type=range]{width:100%;accent-color:var(--red);min-height:40px}
+.seg{display:flex;background:var(--surface2);border:1.5px solid var(--line);border-radius:13px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;border-radius:10px;padding:11px 8px;font-weight:800;font-size:.9rem;color:var(--muted);transition:background .2s,color .2s,transform .13s;min-height:44px}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.seg button:active{transform:scale(.96)}
+.action-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.btn-main{background:linear-gradient(140deg,var(--red),#ff5a3c);color:#fff;box-shadow:0 12px 24px rgba(229,50,45,.32)}
+.btn-main:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 16px 30px rgba(229,50,45,.42)}
+.btn-main:disabled{opacity:.45;cursor:not-allowed;box-shadow:none}
+.btn-soft{background:var(--surface2);border:1.5px solid var(--line);color:var(--ink)}
+.btn-soft:hover{border-color:var(--red);transform:translateY(-2px)}
+.status{margin-top:16px;font-weight:700;font-size:.95rem;display:none;border-radius:13px;padding:13px 16px}
+.status.show{display:block;animation:panelIn .3s}
+.status.ok{background:#e2f6f1;color:#066a5a}
+.status.err{background:#ffe9e7;color:#a11a16}
+.status.work{background:var(--surface2);color:var(--muted)}
+@media(prefers-color-scheme:dark){.status.ok{background:#0d2f2a;color:#2ee6a8}.status.err{background:#3a1414;color:#ff9d97}}
+.spin{width:17px;height:17px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;display:inline-block;animation:sp .7s linear infinite;vertical-align:-3px;margin-right:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+textarea.out{width:100%;min-height:220px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface2);padding:15px;font-weight:500;resize:vertical;margin-top:16px}
+.thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.thumbs img{width:104px;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.result-box{margin-top:16px;background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:16px;display:none}
+.result-box.show{display:block;animation:panelIn .3s}
+.result-box .nums{display:flex;gap:22px;flex-wrap:wrap}
+.result-box .nums b{font-family:Sora,sans-serif;font-size:1.25rem;display:block}
+.result-box .nums span{color:var(--muted);font-size:.83rem;font-weight:700}
+
+/* steps / why */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:24px;transition:transform .22s,box-shadow .22s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .num{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-family:Sora,sans-serif;font-weight:800;display:grid;place-items:center;margin-bottom:14px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.step p{color:var(--muted);margin:0;font-size:.94rem}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.why{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.why{grid-template-columns:1fr}}
+.why .step .num{background:linear-gradient(140deg,var(--teal),#2dd4bf);border-radius:13px}
+
+/* FAQ */
+.faq{display:grid;gap:11px;max-width:820px}
+details{background:var(--surface);border:1.5px solid var(--line);border-radius:15px;overflow:hidden;transition:border-color .2s}
+details[open]{border-color:var(--red)}
+summary{cursor:pointer;font-weight:800;padding:17px 20px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:52px}
+summary::-webkit-details-marker{display:none}
+summary .chev{transition:transform .25s;flex:none;color:var(--red)}
+details[open] summary .chev{transform:rotate(180deg)}
+details .ans{padding:0 20px 18px;color:var(--muted);margin:0}
+
+/* owner */
+.owner-card{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border-radius:22px;padding:30px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;box-shadow:var(--shadow-lg)}
+@media(max-width:820px){.owner-card{grid-template-columns:1fr}}
+.owner-card h2{font-size:1.55rem;font-weight:800}
+.owner-card p{color:#c4d2f2}
+.owner-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.owner-list li{display:flex;gap:10px;align-items:flex-start;color:#dbe6ff;font-weight:600;font-size:.95rem}
+.owner-list svg{flex:none;margin-top:2px}
+.login-box{background:rgba(255,255,255,.07);border:1.5px dashed rgba(255,255,255,.35);border-radius:18px;padding:24px;text-align:center;align-self:center}
+.login-box .lock{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;margin:0 auto 14px}
+.login-box h3{font-size:1.1rem;margin-bottom:6px}
+.login-box p{font-size:.9rem;margin:0 0 18px}
+.login-box .btn{width:100%}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+/* legal */
+.legal{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:820px){.legal{grid-template-columns:1fr}}
+.legal article{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);padding:24px}
+.legal h3{font-size:1.08rem;margin-bottom:9px}
+.legal p{color:var(--muted);margin:0 0 9px;font-size:.94rem}
+.legal p:last-child{margin-bottom:0}
+.placeholder-tag{display:inline-block;background:#fff3d6;color:#92600a;font-weight:800;font-size:.75rem;padding:3px 9px;border-radius:7px;letter-spacing:.03em}
+@media(prefers-color-scheme:dark){.placeholder-tag{background:#3a2c08;color:#fbbf24}}
+
+footer{margin-top:56px;background:var(--navy);color:#c4d2f2}
+.foot-in{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding:44px 0 30px}
+@media(max-width:760px){.foot-in{grid-template-columns:1fr}}
+footer h4{font-family:Sora,sans-serif;color:#fff;margin:0 0 13px;font-size:1rem}
+footer a{display:block;color:#c4d2f2;text-decoration:none;padding:7px 0;font-weight:600;transition:color .2s,transform .2s}
+footer a:hover{color:#fff;transform:translateX(3px)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding:18px 0 calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));font-size:.88rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+.reveal.in{animation:rise .6s cubic-bezier(.2,.8,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Free PDF Store – Free PDF Tools Online home">
+      <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6M9 11h2"/></svg></span>
+      <span>Free <em>PDF</em> Store</span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#tools">Tools</a>
+      <a href="#how">Kaise kaam karta hai</a>
+      <a href="#faq">FAQ</a>
+      <a href="#about" class="keep">About</a>
+      <button class="owner-btn" type="button" data-goto="owner">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        Owner Login
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker"><i></i> 100% Free &nbsp;•&nbsp; No Signup &nbsp;•&nbsp; No Watermark</span>
+      <h1>PDF ka har kaam,<br><span class="hl">bilkul free</span> aur fast.</h1>
+      <p class="lead">Merge, split, compress, convert — students, job seekers aur office work ke liye saare zaroori PDF tools ek hi jagah. Aapki files aapke phone/computer ke browser me hi process hoti hain, kisi server par upload nahi hoti.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="#tools">Tools use karein
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#how">Kaise kaam karta hai?</a>
+      </div>
+      <div class="trust">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> Private — files browser me rehti hain</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg> Fast processing</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.6" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg> Mobile friendly</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg> Bina signup, bina limit*</span>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="doc doc-a"><span class="doc-tag">PDF</span><div class="bar red"></div><div class="bar"></div><div class="bar w70"></div><div class="bar w45"></div><div class="bar w70"></div></div>
+      <div class="doc doc-b"><span class="doc-tag">MERGED ✓</span><div class="bar"></div><div class="bar w70"></div><div class="bar w45"></div><div class="bar"></div></div>
+      <span class="pill pill-1"><i style="background:#e5322d"></i> Merge PDF</span>
+      <span class="pill pill-2"><i style="background:#0e9f8a"></i> Compress</span>
+      <span class="pill pill-3"><i style="background:#2563eb"></i> JPG → PDF</span>
+    </div>
+  </div>
+</div>
+
+<!-- AD SLOT 1 : leaderboard -->
+<div class="ad-slot" aria-label="Advertisement space">
+  <div class="ad-box"><b>Advertisement</b><span class="ad-size">Ad Space — Leaderboard (728×90 / responsive)</span><br>Owner yahan Google AdSense ka ad code lagayega. Abhi ye jagah khaali hai.</div>
+</div>
+
+<!-- TOOLS -->
+<section class="block wrap" id="tools">
+  <div class="sec-head reveal">
+    <h2>Saare tools, ek hi jagah</h2>
+    <p>Jo kaam karna hai, us tool par tap karein. File choose karein, button dabayein, result download karein — bas itna hi.</p>
+  </div>
+  <div class="searchbar reveal">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+    <input id="toolSearch" type="text" placeholder="Tool search karein… jaise merge, compress, jpg" aria-label="Tool search karein">
+  </div>
+  <div class="grid" id="toolGrid"></div>
+  <p id="noTool" style="display:none;color:var(--muted);font-weight:700;margin-top:18px">Is naam ka koi tool nahi mila. Doosra word try karein.</p>
+</section>
+
+<!-- WORKSPACE -->
+<section class="block wrap" id="workspaceSection" style="padding-top:30px">
+  <div class="workspace reveal" id="workspace">
+    <div class="ws-head">
+      <div>
+        <h3 id="wsTitle">Merge PDF</h3>
+        <p id="wsDesc"></p>
+      </div>
+      <span class="ws-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> File browser me hi process hogi</span>
+    </div>
+    <div id="panels"></div>
+  </div>
+</section>
+
+<!-- AD SLOT 2 : in-content rectangle -->
+<div class="ad-slot ad-rect" aria-label="Advertisement space">
+  <div class="ad-box"><b>Advertisement</b><span class="ad-size">Ad Space — In-content (336×280 / responsive)</span><br>Owner yahan Google AdSense ka ad code lagayega. Abhi ye jagah khaali hai.</div>
+</div>
+
+<!-- HOW -->
+<section class="block wrap" id="how">
+  <div class="sec-head reveal">
+    <h2>Sirf 3 easy steps</h2>
+    <p>Koi software install nahi karna, koi account nahi banana. Phone ho ya computer, browser me hi sab ho jayega.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">1</div><h3>Tool choose karein</h3><p>Upar diye tools me se apna kaam chunein — merge, split, compress, convert ya kuch aur.</p></div>
+    <div class="step reveal"><div class="num">2</div><h3>File select karein</h3><p>Apni PDF ya photo choose karein, ya file ko drag karke box me chhod dein. Settings apne hisaab se set karein.</p></div>
+    <div class="step reveal"><div class="num">3</div><h3>Download karein</h3><p>Button dabate hi result taiyaar — nayi file seedha aapke device me download ho jayegi.</p></div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="block wrap" id="why">
+  <div class="sec-head reveal">
+    <h2>Free PDF Store hi kyun?</h2>
+    <p>Students ke notes, sarkari form, job application, office documents — roz ke PDF kaam ke liye banaya gaya hai.</p>
+  </div>
+  <div class="why">
+    <div class="step reveal"><div class="num"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Poori privacy</h3><p>Files kisi server par upload nahi hoti. Saara kaam aapke browser ke andar hota hai, isliye documents sirf aapke paas rehte hain.</p></div>
+    <div class="step reveal"><div class="num"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/></svg></div><h3>Super fast</h3><p>Upload-download ka wait nahi. File select karte hi processing shuru, aur result kuch hi seconds me taiyaar.</p></div>
+    <div class="step reveal"><div class="num"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Bilkul free</h3><p>Saare tools free hain — bina signup, bina watermark. Website ka kharcha ads se nikalta hai, aapki jeb se nahi.</p></div>
+    <div class="step reveal"><div class="num"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Phone par bhi perfect</h3><p>Mobile-first design — chhoti screen par bhi har tool aasani se chalta hai, bade aur saaf buttons ke saath.</p></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block wrap" id="faq">
+  <div class="sec-head reveal">
+    <h2>Aksar poochhe jaane wale sawaal</h2>
+    <p>PDF tools use karne se pehle jo sawaal sabke mann me aate hain, unke jawab yahan hain.</p>
+  </div>
+  <div class="faq">
+    <details class="reveal"><summary>Kya ye tools sach me free hain?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Haan, saare tools bilkul free hain. Koi signup nahi, koi watermark nahi, aur result file par koi logo nahi lagta. Website ads se chalti hai, isliye aapko kuch pay nahi karna padta.</p></details>
+    <details class="reveal"><summary>Meri file kahan jaati hai? Kya wo safe hai?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Aapki file kahin nahi jaati. Saari processing aapke phone ya computer ke browser ke andar hoti hai — file kisi server par upload hi nahi hoti. Isliye Aadhaar, marksheet ya office documents jaise private files bhi surakshit rehte hain.</p></details>
+    <details class="reveal"><summary>PDF ka size kam (compress) kaise karun form bharne ke liye?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Compress PDF tool kholein, apni PDF select karein aur mode chunein. “Smart” mode quality kharab kiye bina size kam karta hai. Agar form me bahut chhota size chahiye (jaise 200 KB), to “Strong” mode use karein — ye scanned/photo wali PDF ka size kaafi kam kar deta hai.</p></details>
+    <details class="reveal"><summary>Photo ko PDF kaise banayein?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">“Images to PDF” tool me ek ya zyada photos select karein, unka order set karein aur “PDF banayein” dabayein. Notes ki photos, documents ki scan copy — sab ek hi PDF me aa jayenge.</p></details>
+    <details class="reveal"><summary>Password wali (locked) PDF chalegi?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Password se locked PDF ko pehle uska password daal kar unlock karna hoga, tabhi tools us par kaam kar payenge. Ye aapke document ki suraksha ke liye hai.</p></details>
+    <details class="reveal"><summary>Kya main phone se use kar sakta/sakti hoon?<svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p class="ans">Bilkul. Website mobile ke liye hi design ki gayi hai. Bas browser me kholein, file choose karein aur download karein — koi app install karne ki zaroorat nahi.</p></details>
+  </div>
+</section>
+
+<!-- AD SLOT 3 : before owner -->
+<div class="ad-slot" aria-label="Advertisement space">
+  <div class="ad-box"><b>Advertisement</b><span class="ad-size">Ad Space — Banner (responsive)</span><br>Owner yahan Google AdSense ka ad code lagayega. Abhi ye jagah khaali hai.</div>
+</div>
+
+<!-- OWNER -->
+<section class="block wrap" id="owner">
+  <div class="owner-card reveal">
+    <div>
+      <h2>Owner / Admin Area</h2>
+      <p>Ye section sirf website ke owner (Adi Gupta) ke liye hai. Public visitors ke liye saare tools upar free me available hain — unhe login ki koi zaroorat nahi.</p>
+      <ul class="owner-list">
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> AdSense ad code lagana aur badalna</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Contact email aur site settings update karna</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Naye tools aur pages add karna</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#2ee6a8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Traffic aur earning ki report dekhna</li>
+      </ul>
+    </div>
+    <div class="login-box">
+      <div class="lock"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+      <h3>Owner Login</h3>
+      <p><span class="placeholder-tag">PLACEHOLDER</span><br><br>Secure owner login hosting aur domain connect hone ke baad yahan activate hoga. Abhi koi password set nahi hai — isliye ye button band hai.</p>
+      <button class="btn btn-red" type="button" disabled aria-disabled="true">Login jald aa raha hai</button>
+    </div>
+  </div>
+</section>
+
+<!-- LEGAL / ABOUT -->
+<section class="block wrap" id="about">
+  <div class="sec-head reveal">
+    <h2>About, Privacy aur Terms</h2>
+    <p>Website ke baare me zaroori jaankari — saaf shabdon me.</p>
+  </div>
+  <div class="legal">
+    <article class="reveal" id="aboutCard">
+      <h3>About Free PDF Store</h3>
+      <p>Free PDF Store, Adi Gupta dwara banayi gayi ek free online service hai, jiska maksad hai ki har student, job seeker aur aam user bina mehenga software khareede apna PDF kaam aasani se kar sake.</p>
+      <p>Merge, split, compress, rotate, convert — roz use hone wale saare tools yahan ek hi jagah, Hindi-English easy language me milte hain.</p>
+    </article>
+    <article class="reveal" id="privacy">
+      <h3>Privacy Policy</h3>
+      <p>Aapki files aapke browser me hi process hoti hain aur kisi server par upload, store ya share nahi ki jaati. Hum aapke documents ko dekh hi nahi sakte.</p>
+      <p>Website par bhavishya me Google AdSense ke ads dikh sakte hain. Ads dikhane ke liye Google cookies ka use kar sakta hai; iski detail Google ki apni privacy policy me milti hai. Aap browser settings se cookies band bhi kar sakte hain.</p>
+    </article>
+    <article class="reveal" id="terms">
+      <h3>Terms of Use</h3>
+      <p>Ye tools “jaisi hai” (as-is) basis par free diye jaate hain. Apni original file ki ek copy hamesha apne paas rakhein, taaki koi galti ho to data na khoye.</p>
+      <p>Tools ka use sirf apni ya apne paas adhikaar wali files par karein. Galat ya gair-kanooni use ki zimmedaari user ki hogi.</p>
+    </article>
+    <article class="reveal" id="contact">
+      <h3>Contact</h3>
+      <p>Sawaal, sujhaav ya koi tool kaam na kare to owner se sampark karein.</p>
+      <p><span class="placeholder-tag">PLACEHOLDER</span> &nbsp;Owner ka contact email yahan add hoga — domain/hosting setup ke samay owner apna official email yahan lagayega.</p>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+          <span>Free <em>PDF</em> Store</span>
+        </a>
+        <p style="max-width:22rem;margin:12px 0 0">Free PDF tools har kisi ke liye — fast, private aur bina signup. Made by Adi Gupta.</p>
+      </div>
+      <div>
+        <h4>Popular Tools</h4>
+        <a href="#tools" data-tool-link="merge">Merge PDF</a>
+        <a href="#tools" data-tool-link="compress">Compress PDF</a>
+        <a href="#tools" data-tool-link="img2pdf">Images to PDF</a>
+        <a href="#tools" data-tool-link="pdf2img">PDF to Images</a>
+        <a href="#tools" data-tool-link="split">Split PDF</a>
+      </div>
+      <div>
+        <h4>Website</h4>
+        <a href="#about">About</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Use</a>
+        <a href="#contact">Contact</a>
+        <a href="#owner">Owner Login</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Free PDF Store • Adi Gupta. All rights reserved.</span>
+      <span>* Device ki memory ke hisaab se bahut badi files slow ho sakti hain.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+(function(){
+"use strict";
+if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";}
+document.getElementById("year").textContent=new Date().getFullYear();
+
+var ICONS={
+ merge:'<path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+ split:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5 20 19M8.5 16.5 20 5"/>',
+ compress:'<path d="M8 3v5H3M16 3v5h5M8 21v-5H3M16 21v-5h5"/><path d="m3 8 5-5M21 8l-5-5M3 16l5 5M21 16l-5 5"/>',
+ img2pdf:'<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/>',
+ pdf2img:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><circle cx="10" cy="14" r="1.6"/><path d="m20 18-3-3-5 5"/>',
+ rotate:'<path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/>',
+ text:'<path d="M5 4h14M12 4v16M9 20h6"/>',
+ pagenum:'<path d="M10 3 8 21M16 3l-2 18M4 8h17M3 16h17"/>',
+ imgcomp:'<path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5z"/>'
+};
+function icon(name,size){return '<svg width="'+(size||26)+'" height="'+(size||26)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[name]+'</svg>';}
+
+var TOOLS=[
+ {id:"merge",name:"Merge PDF",cls:"ic-red",accept:"application/pdf,.pdf",multiple:true,reorder:true,min:2,
+  card:"Kai PDF files ko jod kar ek single PDF banayein. Order bhi set kar sakte hain.",
+  desc:"2 ya zyada PDF files select karein, upar-neeche arrows se unka order set karein, phir Merge dabayein. Saari files ek PDF ban jayegi.",
+  drop:"PDF files yahan chhodein ya choose karein",action:"Merge karke Download karein",kw:"merge jodna combine ek pdf join"},
+ {id:"split",name:"Split PDF",cls:"ic-blue",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"PDF se kuch pages alag nikalein, ya har page ki alag PDF banayein.",
+  desc:"Ek PDF select karein. Kuch khaas pages chahiye to page range likhein (jaise 1-3,5), ya har page ko alag PDF me tod dein.",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Split karke Download karein",kw:"split todna pages alag extract range"},
+ {id:"compress",name:"Compress PDF",cls:"ic-teal",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"PDF ka size kam karein taaki form/upload me aasani se chale jaye.",
+  desc:"Form bharne ya WhatsApp/email par bhejne ke liye PDF ka size kam karein. Smart mode quality bachata hai, Strong mode scanned PDF ko bahut chhota kar deta hai.",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Compress karke Download karein",kw:"compress size kam chhota kb mb reduce form"},
+ {id:"img2pdf",name:"Images to PDF",cls:"ic-violet",accept:"image/*",multiple:true,reorder:true,min:1,
+  card:"Photos (JPG, PNG) ko ek saaf PDF me badlein — notes aur documents ke liye perfect.",
+  desc:"Ek ya zyada photos select karein, order set karein, aur ek hi PDF bana lein. Notes, assignment ya document scan ke liye best hai.",
+  drop:"Photos yahan chhodein ya choose karein",action:"PDF banakar Download karein",kw:"jpg png photo image to pdf banana scan notes"},
+ {id:"pdf2img",name:"PDF to Images",cls:"ic-amber",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"PDF ke har page ko JPG ya PNG photo me badlein.",
+  desc:"PDF select karein aur har page ko high-quality JPG/PNG image me badal lein. Zyada pages honge to ek ZIP file download hogi.",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Images banakar Download karein",kw:"pdf to jpg png image photo convert page"},
+ {id:"rotate",name:"Rotate PDF",cls:"ic-pink",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"Ulte ya tedhe pages ko seedha karein — 90°, 180° ya 270° ghumayein.",
+  desc:"Scan kiya hua page ulta aa gaya? PDF select karke angle chunein, chahein to sirf kuch pages ghumayein.",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Rotate karke Download karein",kw:"rotate ghumana ulta seedha page orientation"},
+ {id:"text",name:"PDF se Text Nikalein",cls:"ic-green",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"PDF ke andar ka text copy karein ya .txt file me download karein.",
+  desc:"PDF select karein — uske andar ka saara text nikal kar yahan dikh jayega. Copy karein ya text file download karein. (Photo/scan wali PDF me text nahi hota.)",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Text nikalein",kw:"text extract copy words txt padhna"},
+ {id:"pagenum",name:"Page Numbers Lagayein",cls:"ic-navy",accept:"application/pdf,.pdf",multiple:false,min:1,
+  card:"Har page par saaf page number lagayein — project aur notes ke liye.",
+  desc:"PDF select karein, number ki jagah aur style chunein. Har page par number lag kar nayi PDF download hogi.",
+  drop:"PDF file yahan chhodein ya choose karein",action:"Number lagakar Download karein",kw:"page number numbering project notes"},
+ {id:"imgcomp",name:"Image Compressor",cls:"ic-cyan",accept:"image/*",multiple:true,min:1,
+  card:"Photo ka size (KB) kam karein aur format badlein — form photo ke liye best.",
+  desc:"Photo select karein, quality aur size set karein. Sarkari form ke liye photo ko 20KB/50KB ke aas-paas karne me bahut kaam aata hai.",
+  drop:"Photos yahan chhodein ya choose karein",action:"Compress karke Download karein",kw:"image photo compress resize kb size jpg png webp form photo"}
+];
+
+var OPTS={
+ merge:"",
+ split:'<div class="opts"><div class="field"><label>Mode</label><div class="seg" data-seg="mode"><button type="button" class="on" data-v="extract">Kuch pages nikalein</button><button type="button" data-v="each">Har page alag PDF</button></div></div>'+
+   '<div class="field" data-only="extract"><label for="splitRange">Page range</label><input type="text" id="splitRange" placeholder="Jaise: 1-3, 5, 8-10" inputmode="numeric"><div class="hint">Comma se alag karein. Khali chhoda to saare pages aayenge.</div></div></div>',
+ compress:'<div class="opts"><div class="field"><label>Mode</label><div class="seg" data-seg="mode"><button type="button" class="on" data-v="smart">Smart (quality safe)</button><button type="button" data-v="strong">Strong (size bahut kam)</button></div><div class="hint">Strong mode pages ko photo bana deta hai — text select/copy nahi hoga. Scanned PDF ke liye best hai.</div></div>'+
+   '<div class="field" data-only="strong" style="display:none"><label for="compLevel">Strong level</label><select id="compLevel"><option value="balanced">Balanced — saaf quality, size kam</option><option value="smallest">Sabse chhota — form upload ke liye</option></select></div></div>',
+ img2pdf:'<div class="opts"><div class="field"><label for="imgPage">Page size</label><select id="imgPage"><option value="a4">A4 page (recommended)</option><option value="fit">Photo ke size ka page</option></select></div>'+
+   '<div class="field"><label for="imgMargin">Kinare par jagah (margin)</label><select id="imgMargin"><option value="36">Thodi si jagah</option><option value="0">Bilkul kinare tak (full page)</option><option value="64">Zyada jagah</option></select></div></div>',
+ pdf2img:'<div class="opts"><div class="field"><label for="p2iFormat">Image format</label><select id="p2iFormat"><option value="jpg">JPG (size chhota)</option><option value="png">PNG (quality best)</option></select></div>'+
+   '<div class="field"><label for="p2iScale">Quality</label><select id="p2iScale"><option value="1.5">Normal — fast</option><option value="2" selected>High — saaf</option><option value="3">Ultra — print quality</option></select></div>'+
+   '<div class="field"><label for="p2iRange">Pages (khali = saare)</label><input type="text" id="p2iRange" placeholder="Jaise: 1-3, 5" inputmode="numeric"></div></div>',
+ rotate:'<div class="opts"><div class="field"><label>Kitna ghumayein?</label><div class="seg" data-seg="angle"><button type="button" class="on" data-v="90">90° →</button><button type="button" data-v="180">180°</button><button type="button" data-v="270">270° ←</button></div></div>'+
+   '<div class="field"><label for="rotRange">Pages (khali = saare)</label><input type="text" id="rotRange" placeholder="Jaise: 2, 4-6" inputmode="numeric"></div></div>',
+ text:"",
+ pagenum:'<div class="opts"><div class="field"><label for="pnPos">Number kahan lage?</label><select id="pnPos"><option value="bc">Neeche beech me</option><option value="br">Neeche daayein (right)</option><option value="tc">Upar beech me</option><option value="tr">Upar daayein (right)</option></select></div>'+
+   '<div class="field"><label for="pnFmt">Style</label><select id="pnFmt"><option value="n">1, 2, 3…</option><option value="page">Page 1, Page 2…</option><option value="of">1 / 10, 2 / 10…</option></select></div>'+
+   '<div class="field"><label for="pnStart">Pehla number</label><input type="number" id="pnStart" value="1" min="0" max="9999"></div>'+
+   '<div class="field"><label for="pnSkip">Pehla page (cover) chhodein?</label><select id="pnSkip"><option value="no">Nahi, sab par lagayein</option><option value="yes">Haan, pehle page par nahi</option></select></div></div>',
+ imgcomp:'<div class="opts"><div class="field"><label for="icFormat">Format</label><select id="icFormat"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>'+
+   '<div class="field"><label for="icWidth">Max width (chaudai)</label><select id="icWidth"><option value="0">Original size</option><option value="1920">1920 px</option><option value="1280">1280 px</option><option value="800">800 px (form ke liye)</option></select></div>'+
+   '<div class="field"><label for="icQuality">Quality: <span id="icQVal">80</span>%</label><input type="range" id="icQuality" min="10" max="100" value="80"><div class="hint">Quality kam = size chhota. Form photo ke liye 50–70% try karein.</div></div></div>'
+};
+
+/* ---------- helpers ---------- */
+function $(s,r){return (r||document).querySelector(s);}
+function fmt(b){if(b<1024)return b+" B";if(b<1048576)return (b/1024).toFixed(1)+" KB";return (b/1048576).toFixed(2)+" MB";}
+function base(name){return name.replace(/\.[^.]+$/,"").replace(/[^\w\- ]+/g,"").trim()||"file";}
+function download(blob,name){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);}
+function parseRange(str,total){
+  if(!str||!str.trim()){var all=[];for(var i=0;i<total;i++)all.push(i);return all;}
+  var out=[],seen={};
+  str.split(",").forEach(function(part){
+    part=part.trim();if(!part)return;
+    var m=part.match(/^(\d+)\s*-\s*(\d+)$/),s,e;
+    if(m){s=+m[1];e=+m[2];}else if(/^\d+$/.test(part)){s=e=+part;}
+    else throw new Error("Page range samajh nahi aaya: \""+part+"\". Is tarah likhein: 1-3, 5");
+    if(s>e){var t=s;s=e;e=t;}
+    for(var p=s;p<=e;p++){if(p>=1&&p<=total&&!seen[p]){seen[p]=1;out.push(p-1);}}
+  });
+  if(!out.length)throw new Error("Is range me koi page nahi mila. PDF me kul "+total+" pages hain.");
+  return out;
+}
+function needLibs(){
+  if(!window.PDFLib)throw new Error("PDF library load nahi hui. Internet check karke page refresh karein.");
+}
+async function loadLib(file){
+  needLibs();
+  try{return await PDFLib.PDFDocument.load(await file.arrayBuffer());}
+  catch(e){throw new Error("\""+file.name+"\" khul nahi payi. Shayad ye password-locked ya kharab PDF hai.");}
+}
+async function loadJs(file){
+  if(!window.pdfjsLib)throw new Error("PDF viewer library load nahi hui. Internet check karke page refresh karein.");
+  try{return await pdfjsLib.getDocument({data:new Uint8Array(await file.arrayBuffer())}).promise;}
+  catch(e){throw new Error("\""+file.name+"\" khul nahi payi. Shayad ye password-locked ya kharab PDF hai.");}
+}
+function canvasBlob(canvas,type,q){return new Promise(function(res){canvas.toBlob(res,type,q);});}
+async function renderPage(doc,pageNum,scale){
+  var page=await doc.getPage(pageNum);
+  var vp=page.getViewport({scale:scale});
+  var canvas=document.createElement("canvas");
+  canvas.width=Math.floor(vp.width);canvas.height=Math.floor(vp.height);
+  var ctx=canvas.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);
+  await page.render({canvasContext:ctx,viewport:vp}).promise;
+  return canvas;
+}
+async function imageBitmap(file){
+  if(window.createImageBitmap){try{return await createImageBitmap(file);}catch(e){}}
+  return new Promise(function(res,rej){
+    var img=new Image();img.onload=function(){res(img);};img.onerror=function(){rej(new Error("\""+file.name+"\" photo khul nahi payi."));};
+    img.src=URL.createObjectURL(file);
+  });
+}
+
+/* ---------- build cards + panels ---------- */
+var grid=$("#toolGrid"),panelsBox=$("#panels"),state={},activeId="merge";
+TOOLS.forEach(function(t){
+  state[t.id]={files:[],tool:t};
+  var card=document.createElement("button");
+  card.type="button";card.className="card reveal";card.dataset.id=t.id;
+  card.dataset.search=(t.name+" "+t.card+" "+t.kw).toLowerCase();
+  card.innerHTML='<span class="ic '+t.cls+'">'+icon(t.id)+'</span><h3>'+t.name+'</h3><p>'+t.card+'</p><span class="go">Tool kholein <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>';
+  card.addEventListener("click",function(){activate(t.id,true);});
+  grid.appendChild(card);
+
+  var p=document.createElement("div");
+  p.className="panel";p.id="panel-"+t.id;
+  p.innerHTML=
+   '<div class="drop" role="button" tabindex="0" aria-label="'+t.drop+'">'+
+     '<span class="ic '+t.cls+'" style="width:56px;height:56px;border-radius:16px;display:inline-grid;place-items:center;color:#fff">'+icon(t.id,28)+'</span>'+
+     '<div class="big">'+t.drop+'</div>'+
+     '<p>'+(t.multiple?"Ek se zyada files bhi select kar sakte hain. ":"")+'File aapke browser me hi rahegi, upload nahi hogi.</p>'+
+     '<span class="btn btn-red pick" style="padding:11px 22px;min-height:44px">File choose karein</span>'+
+   '</div>'+
+   '<input type="file" hidden accept="'+t.accept+'"'+(t.multiple?" multiple":"")+'>'+
+   '<ul class="filelist"></ul>'+(OPTS[t.id]||"")+
+   '<div class="action-row"><button type="button" class="btn btn-main run" disabled>'+t.action+'</button>'+
+   '<button type="button" class="btn btn-soft clear" style="display:none">Saaf karein</button></div>'+
+   '<div class="status" role="status"></div><div class="extra"></div>';
+  panelsBox.appendChild(p);
+
+  var drop=$(".drop",p),input=$("input[type=file]",p);
+  drop.addEventListener("click",function(){input.click();});
+  drop.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();input.click();}});
+  ["dragover","dragenter"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add("over");});});
+  ["dragleave","drop"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove("over");});});
+  drop.addEventListener("drop",function(e){addFiles(t,Array.prototype.slice.call(e.dataTransfer.files));});
+  input.addEventListener("change",function(){addFiles(t,Array.prototype.slice.call(input.files));input.value="";});
+  $(".clear",p).addEventListener("click",function(){state[t.id].files=[];renderFiles(t);setStatus(t,"","");$(".extra",p).innerHTML="";});
+  $(".run",p).addEventListener("click",function(){runTool(t);});
+  p.querySelectorAll(".seg").forEach(function(seg){
+    seg.addEventListener("click",function(e){
+      var b=e.target.closest("button");if(!b)return;
+      seg.querySelectorAll("button").forEach(function(x){x.classList.remove("on");});
+      b.classList.add("on");seg.dataset.value=b.dataset.v;
+      p.querySelectorAll("[data-only]").forEach(function(el){el.style.display=(el.dataset.only===b.dataset.v)?"":"none";});
+    });
+    seg.dataset.value=$("button.on",seg).dataset.v;
+  });
+});
+var q=$("#icQuality");if(q)q.addEventListener("input",function(){$("#icQVal").textContent=q.value;});
+
+function panel(t){return $("#panel-"+t.id);}
+function setStatus(t,msg,kind){
+  var s=$(".status",panel(t));
+  s.className="status"+(msg?" show "+kind:"");
+  s.textContent=String(msg||""); /* textContent only: file names in errors can never inject markup */
+}
+function addFiles(t,files){
+  if(!files.length)return;
+  var isPdf=t.accept.indexOf("pdf")>-1,good=[],bad=0;
+  files.forEach(function(f){
+    var ok=isPdf?(/pdf$/i.test(f.type)||/\.pdf$/i.test(f.name)):(/^image\//.test(f.type));
+    if(ok)good.push(f);else bad++;
+  });
+  if(t.multiple)state[t.id].files=state[t.id].files.concat(good);
+  else state[t.id].files=good.slice(0,1);
+  renderFiles(t);
+  if(bad)setStatus(t,bad+" file galat type ki thi, use chhod diya gaya. Sirf "+(isPdf?"PDF":"photo")+" files chunein.","err");
+  else setStatus(t,"","");
+}
+function renderFiles(t){
+  var p=panel(t),ul=$(".filelist",p),files=state[t.id].files;
+  ul.innerHTML="";
+  files.forEach(function(f,i){
+    var li=document.createElement("li");
+    li.innerHTML='<span class="fname"></span><span class="fsize">'+fmt(f.size)+'</span>';
+    li.querySelector(".fname").textContent=(i+1)+". "+f.name;
+    if(t.reorder&&files.length>1){
+      [["↑","Upar le jayein",-1],["↓","Neeche le jayein",1]].forEach(function(cfg){
+        var b=document.createElement("button");b.type="button";b.className="fbtn";b.textContent=cfg[0];b.title=cfg[1];b.setAttribute("aria-label",cfg[1]);
+        b.disabled=(cfg[2]<0&&i===0)||(cfg[2]>0&&i===files.length-1);
+        b.addEventListener("click",function(){var j=i+cfg[2];var tmp=files[i];files[i]=files[j];files[j]=tmp;renderFiles(t);});
+        li.appendChild(b);
+      });
+    }
+    var x=document.createElement("button");x.type="button";x.className="fbtn";x.textContent="✕";x.title="Hatayein";x.setAttribute("aria-label","File hatayein");
+    x.addEventListener("click",function(){files.splice(i,1);renderFiles(t);});
+    li.appendChild(x);ul.appendChild(li);
+  });
+  $(".run",p).disabled=files.length<t.min;
+  $(".clear",p).style.display=files.length?"":"none";
+  if(files.length&&files.length<t.min)setStatus(t,"Kam se kam "+t.min+" files chahiye. Ek aur file add karein.","work");
+}
+function activate(id,scroll){
+  activeId=id;
+  var t=TOOLS.filter(function(x){return x.id===id;})[0];
+  document.querySelectorAll(".card").forEach(function(c){c.classList.toggle("active",c.dataset.id===id);});
+  document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("on",p.id==="panel-"+id);});
+  $("#wsTitle").textContent=t.name;$("#wsDesc").textContent=t.desc;
+  if(scroll)$("#workspaceSection").scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.querySelectorAll("[data-tool-link]").forEach(function(a){
+  a.addEventListener("click",function(){activate(a.dataset.toolLink,false);});
+});
+document.querySelector("[data-goto]").addEventListener("click",function(){
+  $("#owner").scrollIntoView({behavior:"smooth"});
+});
+$("#toolSearch").addEventListener("input",function(e){
+  var v=e.target.value.trim().toLowerCase(),shown=0;
+  document.querySelectorAll(".card").forEach(function(c){
+    var hit=!v||c.dataset.search.indexOf(v)>-1;
+    c.style.display=hit?"":"none";if(hit)shown++;
+  });
+  $("#noTool").style.display=shown?"none":"block";
+});
+activate("merge",false);
+
+/* ---------- tool actions ---------- */
+function segVal(t,name){var s=$('[data-seg="'+name+'"]',panel(t));return s?s.dataset.value:null;}
+function resultBox(t,html){$(".extra",panel(t)).innerHTML='<div class="result-box show">'+html+'</div>';}
+
+var ACTIONS={
+ merge:async function(t,files){
+   var out=await PDFLib.PDFDocument.create(),total=0;
+   for(var i=0;i<files.length;i++){
+     var src=await loadLib(files[i]);
+     var pages=await out.copyPages(src,src.getPageIndices());
+     pages.forEach(function(pg){out.addPage(pg);total++;});
+   }
+   download(new Blob([await out.save()],{type:"application/pdf"}),"adi-merged.pdf");
+   return files.length+" PDF jod kar "+total+" pages ki ek PDF download ho gayi. ✓";
+ },
+ split:async function(t,files){
+   var src=await loadLib(files[0]),total=src.getPageCount(),mode=segVal(t,"mode");
+   if(mode==="each"){
+     if(!window.JSZip)throw new Error("ZIP library load nahi hui. Internet check karke refresh karein.");
+     var zip=new JSZip();
+     for(var i=0;i<total;i++){
+       var one=await PDFLib.PDFDocument.create();
+       var pg=await one.copyPages(src,[i]);one.addPage(pg[0]);
+       zip.file(base(files[0].name)+"-page-"+(i+1)+".pdf",await one.save());
+     }
+     download(await zip.generateAsync({type:"blob"}),base(files[0].name)+"-pages.zip");
+     return total+" pages ki alag-alag PDF ek ZIP file me download ho gayi. ✓";
+   }
+   var idx=parseRange($("#splitRange").value,total);
+   var out=await PDFLib.PDFDocument.create();
+   var pages=await out.copyPages(src,idx);
+   pages.forEach(function(pg){out.addPage(pg);});
+   download(new Blob([await out.save()],{type:"application/pdf"}),base(files[0].name)+"-selected-pages.pdf");
+   return idx.length+" page(s) nikaal kar nayi PDF download ho gayi. ✓";
+ },
+ compress:async function(t,files){
+   var before=files[0].size,mode=segVal(t,"mode"),bytes;
+   if(mode==="smart"){
+     var doc=await loadLib(files[0]);
+     doc.setTitle("");doc.setAuthor("");doc.setSubject("");doc.setKeywords([]);doc.setProducer("Free PDF Store");
+     bytes=await doc.save({useObjectStreams:true});
+   }else{
+     var level=$("#compLevel").value;
+     var scale=level==="smallest"?1.15:1.6,quality=level==="smallest"?0.55:0.72;
+     var js=await loadJs(files[0]);
+     var out=await PDFLib.PDFDocument.create();
+     for(var i=1;i<=js.numPages;i++){
+       var page=await js.getPage(i),vp=page.getViewport({scale:1});
+       var canvas=await renderPage(js,i,scale);
+       var jpg=await canvasBlob(canvas,"image/jpeg",quality);
+       var img=await out.embedJpg(await jpg.arrayBuffer());
+       var pg=out.addPage([vp.width,vp.height]);
+       pg.drawImage(img,{x:0,y:0,width:vp.width,height:vp.height});
+     }
+     bytes=await out.save({useObjectStreams:true});
+   }
+   download(new Blob([bytes],{type:"application/pdf"}),base(files[0].name)+"-compressed.pdf");
+   var after=bytes.length,saved=Math.round((1-after/before)*100);
+   resultBox(t,'<div class="nums"><div><b>'+fmt(before)+'</b><span>Pehle ka size</span></div><div><b>'+fmt(after)+'</b><span>Naya size</span></div><div><b>'+(saved>0?saved+"% kam":"—")+'</b><span>Size me kami</span></div></div>');
+   return saved>0?("Ho gaya! Size "+fmt(before)+" se "+fmt(after)+" ho gaya ("+saved+"% kam). File download ho gayi. ✓")
+     :("File download ho gayi, lekin is PDF ka size aur kam nahi ho paya — ye pehle se hi optimized lagti hai. Strong mode try karke dekhein.");
+ },
+ img2pdf:async function(t,files){
+   var out=await PDFLib.PDFDocument.create();
+   var mode=$("#imgPage").value,margin=+$("#imgMargin").value;
+   for(var i=0;i<files.length;i++){
+     var f=files[i],img;
+     if(/jpe?g$/i.test(f.type)||/\.jpe?g$/i.test(f.name))img=await out.embedJpg(await f.arrayBuffer());
+     else if(/png$/i.test(f.type)||/\.png$/i.test(f.name))img=await out.embedPng(await f.arrayBuffer());
+     else{
+       var bmp=await imageBitmap(f),cv=document.createElement("canvas");
+       cv.width=bmp.width;cv.height=bmp.height;
+       var cx=cv.getContext("2d");cx.fillStyle="#fff";cx.fillRect(0,0,cv.width,cv.height);cx.drawImage(bmp,0,0);
+       img=await out.embedJpg(await (await canvasBlob(cv,"image/jpeg",0.92)).arrayBuffer());
+     }
+     var pw,ph;
+     if(mode==="fit"){
+       var s=Math.min(1,1200/Math.max(img.width,img.height));
+       pw=img.width*s;ph=img.height*s;
+       var pg1=out.addPage([pw,ph]);pg1.drawImage(img,{x:0,y:0,width:pw,height:ph});
+     }else{
+       var land=img.width>img.height;pw=land?841.89:595.28;ph=land?595.28:841.89;
+       var availW=pw-margin*2,availH=ph-margin*2;
+       var sc=Math.min(availW/img.width,availH/img.height);
+       var w=img.width*sc,h=img.height*sc;
+       var pg2=out.addPage([pw,ph]);
+       pg2.drawImage(img,{x:(pw-w)/2,y:(ph-h)/2,width:w,height:h});
+     }
+   }
+   download(new Blob([await out.save()],{type:"application/pdf"}),"adi-images.pdf");
+   return files.length+" photo(s) ki "+files.length+" page ki PDF download ho gayi. ✓";
+ },
+ pdf2img:async function(t,files){
+   var doc=await loadJs(files[0]);
+   var format=$("#p2iFormat").value,scale=+$("#p2iScale").value;
+   var idx=parseRange($("#p2iRange").value,doc.numPages);
+   var type=format==="png"?"image/png":"image/jpeg",ext=format;
+   var blobs=[],thumbs=[];
+   for(var k=0;k<idx.length;k++){
+     var canvas=await renderPage(doc,idx[k]+1,scale);
+     var blob=await canvasBlob(canvas,type,0.92);
+     blobs.push({name:base(files[0].name)+"-page-"+(idx[k]+1)+"."+ext,blob:blob});
+     if(thumbs.length<6)thumbs.push(URL.createObjectURL(blob));
+   }
+   if(blobs.length===1)download(blobs[0].blob,blobs[0].name);
+   else{
+     if(!window.JSZip)throw new Error("ZIP library load nahi hui. Internet check karke refresh karein.");
+     var zip=new JSZip();blobs.forEach(function(b){zip.file(b.name,b.blob);});
+     download(await zip.generateAsync({type:"blob"}),base(files[0].name)+"-images.zip");
+   }
+   $(".extra",panel(t)).innerHTML='<div class="thumbs">'+thumbs.map(function(u){return '<img src="'+u+'" alt="PDF page preview">';}).join("")+'</div>'+(idx.length>6?'<p style="color:var(--muted);font-weight:700">Pehle 6 pages ka preview dikhaya gaya hai. Kul '+idx.length+' images download hui hain.</p>':"");
+   return idx.length+" image(s) taiyaar hokar download ho gayi. ✓";
+ },
+ rotate:async function(t,files){
+   var doc=await loadLib(files[0]),angle=+segVal(t,"angle");
+   var idx=parseRange($("#rotRange").value,doc.getPageCount());
+   idx.forEach(function(i){
+     var pg=doc.getPage(i);
+     pg.setRotation(PDFLib.degrees(((pg.getRotation().angle+angle)%360+360)%360));
+   });
+   download(new Blob([await doc.save()],{type:"application/pdf"}),base(files[0].name)+"-rotated.pdf");
+   return idx.length+" page(s) "+angle+"° ghuma kar PDF download ho gayi. ✓";
+ },
+ text:async function(t,files){
+   var doc=await loadJs(files[0]),parts=[];
+   for(var i=1;i<=doc.numPages;i++){
+     var page=await doc.getPage(i),tc=await page.getTextContent(),line="";
+     tc.items.forEach(function(it){line+=it.str+(it.hasEOL?"\n":" ");});
+     parts.push("—— Page "+i+" ——\n"+line.trim());
+   }
+   var txt=parts.join("\n\n");
+   var words=txt.replace(/—— Page \d+ ——/g,"").split(/\s+/).filter(Boolean).length;
+   $(".extra",panel(t)).innerHTML='<textarea class="out" readonly aria-label="PDF se nikala gaya text"></textarea>'+
+     '<div class="action-row"><button type="button" class="btn btn-soft" id="copyText">Text copy karein</button>'+
+     '<button type="button" class="btn btn-soft" id="dlText">.txt file download karein</button></div>';
+   var ta=$(".extra textarea",panel(t));ta.value=txt;
+   $("#copyText").addEventListener("click",function(){
+     ta.select();
+     function done(){setStatus(t,"Text copy ho gaya. Ab kahin bhi paste kar sakte hain. ✓","ok");}
+     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(done,function(){document.execCommand("copy");done();});
+     else{document.execCommand("copy");done();}
+   });
+   $("#dlText").addEventListener("click",function(){download(new Blob([txt],{type:"text/plain;charset=utf-8"}),base(files[0].name)+".txt");});
+   if(words<3)return "Is PDF me text mila hi nahi — ye shayad photo/scan wali PDF hai, jisme text photo ke roop me hota hai.";
+   return doc.numPages+" pages se lagbhag "+words+" shabd nikal aaye. Neeche se copy ya download karein. ✓";
+ },
+ pagenum:async function(t,files){
+   var doc=await loadLib(files[0]);
+   var font=await doc.embedFont(PDFLib.StandardFonts.HelveticaBold);
+   var pos=$("#pnPos").value,fmtStyle=$("#pnFmt").value,start=+$("#pnStart").value||0,skip=$("#pnSkip").value==="yes";
+   var total=doc.getPageCount(),size=11,gray=PDFLib.rgb(0.25,0.3,0.4);
+   doc.getPages().forEach(function(pg,i){
+     if(skip&&i===0)return;
+     var n=start+i-(skip?1:0);
+     var label=fmtStyle==="page"?("Page "+n):fmtStyle==="of"?(n+" / "+(start+total-1-(skip?1:0))):String(n);
+     var w=pg.getWidth(),h=pg.getHeight(),tw=font.widthOfTextAtSize(label,size);
+     var x=pos.charAt(1)==="c"?(w-tw)/2:(w-tw-36);
+     var y=pos.charAt(0)==="b"?24:(h-36);
+     pg.drawText(label,{x:x,y:y,size:size,font:font,color:gray});
+   });
+   download(new Blob([await doc.save()],{type:"application/pdf"}),base(files[0].name)+"-numbered.pdf");
+   return total+" pages par number lag kar PDF download ho gayi. ✓";
+ },
+ imgcomp:async function(t,files){
+   var type=$("#icFormat").value,maxW=+$("#icWidth").value,q=+$("#icQuality").value/100;
+   var ext=type==="image/png"?"png":type==="image/webp"?"webp":"jpg";
+   var outs=[],before=0,after=0;
+   for(var i=0;i<files.length;i++){
+     var bmp=await imageBitmap(files[i]);
+     var w=bmp.width,h=bmp.height;
+     if(maxW&&w>maxW){h=Math.round(h*maxW/w);w=maxW;}
+     var cv=document.createElement("canvas");cv.width=w;cv.height=h;
+     var cx=cv.getContext("2d");
+     if(type==="image/jpeg"){cx.fillStyle="#fff";cx.fillRect(0,0,w,h);}
+     cx.drawImage(bmp,0,0,w,h);
+     var blob=await canvasBlob(cv,type,q);
+     if(!blob)throw new Error("Photo process nahi ho payi. Doosri photo try karein.");
+     outs.push({name:base(files[i].name)+"-compressed."+ext,blob:blob});
+     before+=files[i].size;after+=blob.size;
+   }
+   if(outs.length===1)download(outs[0].blob,outs[0].name);
+   else{
+     if(!window.JSZip)throw new Error("ZIP library load nahi hui. Internet check karke refresh karein.");
+     var zip=new JSZip();outs.forEach(function(o){zip.file(o.name,o.blob);});
+     download(await zip.generateAsync({type:"blob"}),"adi-images-compressed.zip");
+   }
+   var saved=Math.round((1-after/before)*100);
+   resultBox(t,'<div class="nums"><div><b>'+fmt(before)+'</b><span>Pehle ka size</span></div><div><b>'+fmt(after)+'</b><span>Naya size</span></div><div><b>'+(saved>0?saved+"% kam":"—")+'</b><span>Size me kami</span></div></div>');
+   return outs.length+" photo(s) compress hokar download ho gayi — "+fmt(before)+" se "+fmt(after)+". ✓";
+ }
+};
+
+async function runTool(t){
+  var files=state[t.id].files.slice();
+  if(files.length<t.min)return;
+  var btn=$(".run",panel(t)),old=btn.innerHTML;
+  btn.disabled=true;btn.innerHTML='<span class="spin"></span>Kaam ho raha hai…';
+  setStatus(t,"Processing chal rahi hai, thoda intezaar karein…","work");
+  try{
+    var msg=await ACTIONS[t.id](t,files);
+    setStatus(t,msg,"ok");
+  }catch(e){
+    setStatus(t,(e&&e.message)?e.message:"Kuch gadbad ho gayi. File check karke dobara try karein.","err");
+  }finally{
+    btn.disabled=state[t.id].files.length<t.min;btn.innerHTML=old;
+  }
+}
+
+/* scroll reveal */
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});
+},{threshold:0.12});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+})();
+</script>
+</body>
+</html>
